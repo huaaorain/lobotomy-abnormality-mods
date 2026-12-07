@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<creature_list>
+  <creature name="ZombieAbnormality" src="ZombieAbnormality" id="930101">
+    <stat>ZombieAbnormality_stat</stat>
+  </creature>
+</creature_list>

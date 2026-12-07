@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<equipment_list>
+  <!-- Internal combat definition referenced by the abnormality's specialDamage table. -->
+  <equipment id="930111" type="weapon">
+    <name>PVZZombie_Bite</name>
+    <damage type="R" min="12" max="20" />
+    <range>10</range>
+    <maxNum>0</maxNum>
+  </equipment>
+</equipment_list>

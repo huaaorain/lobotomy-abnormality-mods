@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<creature>
+  <script>ZombieAbnormality</script>
+  <stat>
+    <riskLevel>3</riskLevel>
+    <maxWorkCount>4</maxWorkCount>
+    <workProb type="R">
+      <prob level="1">0.95</prob>
+      <prob level="2">0.95</prob>
+      <prob level="3">0.95</prob>
+      <prob level="4">0.90</prob>
+      <prob level="5">0.90</prob>
+    </workProb>
+    <workProb type="W">
+      <prob level="1">0.20</prob>
+      <prob level="2">0.20</prob>
+      <prob level="3">0.20</prob>
+      <prob level="4">0.20</prob>
+      <prob level="5">0.20</prob>
+    </workProb>
+    <workProb type="B">
+      <prob level="1">0.00</prob>
+      <prob level="2">0.00</prob>
+      <prob level="3">0.00</prob>
+      <prob level="4">0.00</prob>
+      <prob level="5">0.00</prob>
+    </workProb>
+    <workProb type="P">
+      <prob level="1">0.20</prob>
+      <prob level="2">0.20</prob>
+      <prob level="3">0.20</prob>
+      <prob level="4">0.20</prob>
+      <prob level="5">0.20</prob>
+    </workProb>
+    <qliphoth>3</qliphoth>
+    <workCooltime>8</workCooltime>
+    <escapeable>true</escapeable>
+    <hp>900</hp>
+    <speed>3</speed>
+    <feelingStateCubeBounds>
+      <cube>5</cube>
+      <cube>12</cube>
+      <cube>18</cube>
+    </feelingStateCubeBounds>
+    <workDamage type="R" min="5" max="10" />
+    <specialDamage>
+      <weapon id="bite" weaponId="930111" />
+    </specialDamage>
+    <workSpeed>0.3</workSpeed>
+    <observeInfo total="152">
+      <observeElement name="stat" cost="8" />
+      <observeElement name="defense" cost="8" />
+      <observeElement name="work_r" cost="10" />
+      <observeElement name="work_w" cost="10" />
+      <observeElement name="work_b" cost="10" />
+      <observeElement name="work_p" cost="10" />
+      <observeElement name="care_0" cost="8" />
+      <observeElement name="care_1" cost="8" />
+      <observeElement name="care_2" cost="8" />
+      <observeElement name="care_3" cost="8" />
+      <observeElement name="care_4" cost="8" />
+      <observeElement name="care_5" cost="8" />
+      <observeElement name="care_6" cost="8" />
+      <observeElement name="care_7" cost="8" />
+      <observeElement name="care_8" cost="8" />
+      <observeElement name="care_9" cost="8" />
+      <observeElement name="care_10" cost="8" />
+      <observeElement name="care_11" cost="8" />
+    </observeInfo>
+    <observeBonus level="1" type="speed">3</observeBonus>
+    <observeBonus level="2" type="prob">3</observeBonus>
+    <observeBonus level="3" type="speed">3</observeBonus>
+    <observeBonus level="4" type="prob">3</observeBonus>
+    <equipment level="4" cost="70" equipId="930121" />
+    <equipment level="4" cost="70" equipId="930122" />
+    <equipment level="3" prob="0.01" equipId="930123" />
+    <defense id="1">
+      <defenseElement type="R">1.5</defenseElement>
+      <defenseElement type="W">0.0</defenseElement>
+      <defenseElement type="B">1.0</defenseElement>
+      <defenseElement type="P">0.0</defenseElement>
+    </defense>
+  </stat>
+  <graph>
+    <node id="creature" x="-1.6" y="-1.8" type="creature" />
+    <node id="workspace" x="1.9" y="-1.8" type="workspace" />
+    <node id="outter" x="0" y="0" type="outterDoor" />
+    <node id="inner" x="2" y="-1.8" type="innerDoor" />
+    <node id="teddy" x="-0.2" y="-1.8" type="custom" />
+    <edge node1="teddy" node2="inner" type="road" />
+    <edge node1="workspace" node2="inner" type="road" />
+    <edge node1="creature" node2="workspace" type="road" />
+  </graph>
+  <anim prefab="Custom/ZombieAnim" x="-1" y="-2" />
+  <portrait src="Custom/Zombie" />
+  <child>ZombieBrood_stat</child>
+</creature>

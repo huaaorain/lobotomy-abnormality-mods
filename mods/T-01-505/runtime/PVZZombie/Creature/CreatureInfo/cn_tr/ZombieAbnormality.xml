@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<creature>
+  <info id="930101">
+    <narration action="move">#0進入了$0的收容單元。</narration>
+    <narration action="mid1">[{$0換了一身裝扮，但它看上去並不滿意。}]</narration>
+  </info>
+  <observe level="1">
+    <collection>
+      <codeNo openLevel="0">T-01-505</codeNo>
+      <portrait openLevel="1">Custom/Zombie</portrait>
+      <name openLevel="1">我們來了</name>
+      <riskLevel openLevel="1">WAW</riskLevel>
+      <openText>它只是想回到自己的草坪。</openText>
+    </collection>
+    <desc id="1" openLevel="0">[{一隻不屬於這座設施的殭屍正在尋找出口。}]</desc>
+    <desc id="2" openLevel="2">[{本能工作會讓它安靜下來。其他工作則使它更加躁動。}]</desc>
+    <desc id="3" openLevel="4">[{被它殺死的員工或文職會在 8 秒後原地生成小鬼，冰車撞死的人除外。小鬼出生 3 秒後變形。鎮壓源頭會中止孵化，全群定格 2 秒後死亡。}]</desc>
+    <specialTipSize size="12">
+      <specialTip openLevel="0" key="0">收容室的門始終關著。兩次巡查之間，T-01-505 的形象發生了改變。</specialTip>
+      <specialTip openLevel="1" key="1">T-01-505 遵從自己的本能。</specialTip>
+      <specialTip openLevel="2" key="2">每完成一次本能工作，T-01-505 的本能便得到滿足，逆卡巴拉計數器增加 1 點。</specialTip>
+      <specialTip openLevel="3" key="3">每完成一次溝通工作，T-01-505 的逆卡巴拉計數器便會減少 1 點。</specialTip>
+      <specialTip openLevel="4" key="4">每完成一次洞察或壓迫工作，T-01-505 的逆卡巴拉計數器便會減少 2 點。</specialTip>
+      <specialTip openLevel="5" key="5">長時間無人對 T-01-505 進行本能工作時，逆卡巴拉計數器會逐點下降。計數越低，距離下一次下降的時間就越短。</specialTip>
+      <specialTip openLevel="6" key="6">計數歸零時，T-01-505 仍在收容室裡，門外卻會出現一層薄霧。霧會沿通道靠近最近可達的職員或文職。留在霧中的人員會持續受到精神傷害。請立即調離現場人員，迷霧本身無法鎮壓。</specialTip>
+      <specialTip openLevel="7" key="7">在「霧」中停留過久的工作人員，身上發生了不可逆的轉變。</specialTip>
+      <specialTip openLevel="8" key="8">「XX 已經死了。可那層霧在他的屍體上停了一會兒，他又站起來了。」</specialTip>
+      <specialTip openLevel="9" key="9">「霧」每成功轉化一人，覆蓋半徑便擴大一倍。當同一輪「霧」完成第三次轉化時，T-01-505 將會出逃。</specialTip>
+      <specialTip openLevel="10" key="10">被 T-01-505 啃食而死的生命體，會在死後一段時間發生轉變。</specialTip>
+      <specialTip openLevel="11" key="11">當源頭被鎮壓後，一切重歸平靜。</specialTip>
+    </specialTipSize>
+  </observe>
+  <child>
+    <name>我們來了</name>
+    <codeId>T-01-505</codeId>
+  </child>
+</creature>

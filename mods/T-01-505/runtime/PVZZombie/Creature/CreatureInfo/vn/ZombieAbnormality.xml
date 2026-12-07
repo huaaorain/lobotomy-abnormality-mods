@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<creature>
+  <info id="930101">
+    <narration action="move">#0 has entered $0's containment unit.</narration>
+    <narration action="mid1">[{$0 has changed outfits again. It still looks restless.}]</narration>
+  </info>
+  <observe level="1">
+    <collection>
+      <codeNo openLevel="0">T-01-505</codeNo>
+      <portrait openLevel="1">Custom/Zombie</portrait>
+      <name openLevel="1">We are coming</name>
+      <riskLevel openLevel="1">WAW</riskLevel>
+      <openText>It just wants to get back to its lawn.</openText>
+    </collection>
+    <desc id="1" openLevel="0">[{A zombie far from home keeps looking for the exit.}]</desc>
+    <desc id="2" openLevel="2">[{Instinct work helps it settle. Other work makes it restless.}]</desc>
+    <desc id="3" openLevel="4">[{Eight seconds after a zombie kills an agent or clerk, an imp rises where they fell. Ice machine kills are exempt. Imps change form three seconds after birth. Suppressing the source cancels pending infections and freezes its brood for two seconds before death.}]</desc>
+    <specialTipSize size="12">
+      <specialTip openLevel="0" key="0">The containment door stayed shut. Between two inspections, T-01-505 changed its appearance.</specialTip>
+      <specialTip openLevel="1" key="1">T-01-505 follows its instincts.</specialTip>
+      <specialTip openLevel="2" key="2">Completing Instinct work satisfies T-01-505's instincts and raises its Qliphoth Counter by 1.</specialTip>
+      <specialTip openLevel="3" key="3">Each completed Attachment work session lowers T-01-505's Qliphoth Counter by 1.</specialTip>
+      <specialTip openLevel="4" key="4">Each completed Insight or Repression work session lowers T-01-505's Qliphoth Counter by 2.</specialTip>
+      <specialTip openLevel="5" key="5">If no one performs Instinct work on T-01-505 for a long time, the Qliphoth Counter falls one point at a time. Each drop comes sooner than the last.</specialTip>
+      <specialTip openLevel="6" key="6">When the counter reaches zero, T-01-505 is still in containment, but a thin fog appears outside the door. It moves through the corridors toward the nearest reachable agent or clerk. Personnel in the fog suffer ongoing mental damage. Evacuate them at once. The fog cannot be suppressed.</specialTip>
+      <specialTip openLevel="7" key="7">Personnel who remained in the fog too long underwent an irreversible change.</specialTip>
+      <specialTip openLevel="8" key="8">"XX was dead. But the fog lingered over his body for a little while, and he stood up again."</specialTip>
+      <specialTip openLevel="9" key="9">Each time the fog transforms someone, its radius doubles. When the same fog completes its third transformation, T-01-505 breaches containment.</specialTip>
+      <specialTip openLevel="10" key="10">A creature bitten to death by T-01-505 undergoes a change some time after death.</specialTip>
+      <specialTip openLevel="11" key="11">Once the source is suppressed, all is quiet again.</specialTip>
+    </specialTipSize>
+  </observe>
+  <child>
+    <name>We are coming</name>
+    <codeId>T-01-505</codeId>
+  </child>
+</creature>

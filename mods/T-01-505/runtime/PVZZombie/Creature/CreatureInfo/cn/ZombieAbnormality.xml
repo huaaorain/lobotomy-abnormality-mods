@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<creature>
+  <info id="930101">
+    <narration action="move">
+      #0进入了$0的收容单元。
+    </narration>
+    <narration action="mid1">
+      [{$0换了一身装扮，但它看上去并不满意。}]
+    </narration>
+  </info>
+  <observe level="1">
+    <collection>
+      <codeNo openLevel="0">T-01-505</codeNo>
+      <portrait openLevel="1">Custom/Zombie</portrait>
+      <name openLevel="1">我们来了</name>
+      <riskLevel openLevel="1">WAW</riskLevel>
+      <openText>它只是想回到自己的草坪。</openText>
+    </collection>
+    <desc id="1" openLevel="0">
+      [{一只不属于这座设施的僵尸。它不会攻击植物，只想找到离开的出口。}]
+    </desc>
+    <desc id="2" openLevel="2">
+      [{本能工作会让它安静下来；沟通和其他工作则会刺激它寻找出口。}]
+    </desc>
+    <desc id="3" openLevel="4">[{被它杀死的员工或文职会在 8 秒后原地生成小鬼，冰车撞死的人除外。小鬼出生 3 秒后变形。镇压源头会中止孵化，全群定格 2 秒后死亡。}]</desc>
+    <specialTipSize size="12">
+      <specialTip openLevel="0" key="0">收容室的门始终关着。两次巡查之间，T-01-505 的形象发生了改变。</specialTip>
+      <specialTip openLevel="1" key="1">T-01-505 遵从自己的本能。</specialTip>
+      <specialTip openLevel="2" key="2">每完成一次本能工作，T-01-505 的本能便得到满足，逆卡巴拉计数器增加 1 点。</specialTip>
+      <specialTip openLevel="3" key="3">每完成一次沟通工作，T-01-505 的逆卡巴拉计数器便会减少 1 点。</specialTip>
+      <specialTip openLevel="4" key="4">每完成一次洞察或压迫工作，T-01-505 的逆卡巴拉计数器便会减少 2 点。</specialTip>
+      <specialTip openLevel="5" key="5">长时间无人对 T-01-505 进行本能工作时，逆卡巴拉计数器会逐点下降。计数越低，距离下一次下降的时间就越短。</specialTip>
+      <specialTip openLevel="6" key="6">计数归零时，T-01-505 仍在收容室里，门外却会出现一层薄雾。雾会沿通道靠近最近可达的职员或文职。留在雾中的人员会持续受到精神伤害。请立即调离现场人员，迷雾本身无法镇压。</specialTip>
+      <specialTip openLevel="7" key="7">在“雾”中停留过久的工作人员，身上发生了不可逆的转变。</specialTip>
+      <specialTip openLevel="8" key="8">“XX 已经死了。可那层雾在他的尸体上停了一会儿，他又站起来了。”</specialTip>
+      <specialTip openLevel="9" key="9">“雾”每成功转化一人，覆盖半径便扩大一倍。当同一轮“雾”完成第三次转化时，T-01-505 将会出逃。</specialTip>
+      <specialTip openLevel="10" key="10">被 T-01-505 啃食而死的生命体，会在死后一段时间发生转变。</specialTip>
+      <specialTip openLevel="11" key="11">当源头被镇压后，一切重归平静。</specialTip>
+    </specialTipSize>
+  </observe>
+  <child>
+    <name>我们来了</name>
+    <codeId>T-01-505</codeId>
+  </child>
+</creature>

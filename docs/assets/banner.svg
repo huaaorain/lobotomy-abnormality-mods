@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title desc">
+  <title id="title">Lobotomy Corporation · Abnormality Mods</title>
+  <desc id="desc">An archive cover with a containment door, its three lit counter marks and a trail of mist leading into the corridor.</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#424c4a" stroke-width="1"/></pattern>
+    <pattern id="hazard" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="8" height="22" fill="#dbb15a"/></pattern>
+    <linearGradient id="wash" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#202623"/><stop offset="1" stop-color="#283431"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="314" rx="8" fill="url(#wash)" stroke="#667065" stroke-width="2"/>
+  <path d="M676 1H1195V315H586Z" fill="url(#grid)" opacity=".55"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="68" fill="#e2bb72" font-size="21" font-weight="700" letter-spacing="3">LOBOTOMY CORPORATION</text>
+    <text x="51" y="153" fill="#faf6e9" font-size="78" font-weight="700" letter-spacing="-3">Abnormality</text>
+    <text x="52" y="234" fill="#faf6e9" font-size="78" font-weight="700" letter-spacing="-3">Mods</text>
+    <path d="M54 270h377" stroke="#7f8e80"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M754 242 H1117 M762 255 H1128 M765 266 H1117" fill="none" stroke="#889386" stroke-width="1.5"/>
+    <path d="M820 241V85l23-24h126l24 24v156" stroke="#c1c6b6" stroke-width="4" fill="#23302b"/>
+    <path d="M834 239V92l17-17h109l18 17v147" stroke="#7e8f7e" stroke-width="2" fill="#344039"/>
+    <path d="M849 82h110" stroke="url(#hazard)" stroke-width="9"/>
+    <path d="M846 235V102l11-12h97l12 12v133" stroke="#a8b29c" stroke-width="3" fill="#202c27"/>
+    <rect x="865" y="110" width="80" height="35" rx="4" fill="#141d19" stroke="#899a82" stroke-width="3"/>
+    <path d="M878 121v13m16-13v13m16-13v13" stroke="#ffd38a" stroke-width="6"/>
+    <path d="M848 162h118m-60 1v70" stroke="#627260" stroke-width="3"/>
+    <path d="M875 219c34-5 29 7 62 3s48-18 83-9 58-5 79-16m-207 34c57-11 71 8 103-1s54-6 71-5 33-4 49-13" fill="none" stroke="#9ebba7" stroke-width="4" opacity=".8"/>
+    <path d="M954 198c30-13 48-5 69-2s48-4 66-13" fill="none" stroke="#718f7e" stroke-width="3"/>
+  </g>
+  <path d="M54 276h48" stroke="#d7a24d" stroke-width="5"/>
+</svg>

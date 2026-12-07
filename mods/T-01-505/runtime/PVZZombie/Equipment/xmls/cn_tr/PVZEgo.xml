@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<localize>
+  <text id="PVZFlag_name">進攻旗</text>
+  <text id="PVZFlag_desc">旗子上畫著一顆大腦。這樣，連最後一排也知道今天的目標。</text>
+  <text id="PVZFlag_effect">每次揮旗發射一顆大腦，命中時造成紅色傷害。</text>
+  <text id="PVZJacket_name">普通殭屍的夾克</text>
+  <text id="PVZJacket_desc">棕色夾克的袖口已經開線，條紋領帶卻還打得很端正。</text>
+  <text id="PVZPot_name">戴夫的鍋</text>
+  <text id="PVZPot_desc">移動速度 +3，生命上限 +15，精神上限 -10。</text>
+</localize>

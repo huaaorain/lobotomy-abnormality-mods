@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<localize>
+  <text id="PVZFlag_name">Rally Flag</text>
+  <text id="PVZFlag_desc">A brain is painted on the flag so even the back row knows what to aim for.</text>
+  <text id="PVZFlag_effect">Each swing launches one brain that deals RED damage on impact.</text>
+  <text id="PVZJacket_name">Zombie Jacket</text>
+  <text id="PVZJacket_desc">The brown jacket is fraying at the cuffs. The striped tie is still knotted neatly.</text>
+  <text id="PVZPot_name">Dave's Pot</text>
+  <text id="PVZPot_desc">Movement Speed +3, Max HP +15, Max SP -10.</text>
+</localize>

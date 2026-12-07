@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<localize>
+  <text id="PVZFlag_name">进攻旗</text>
+  <text id="PVZFlag_desc">旗子上画着一颗大脑。这样，连最后一排也知道今天的目标。</text>
+  <text id="PVZFlag_effect">每次挥旗发射一颗大脑，命中时造成红色伤害。</text>
+  <text id="PVZJacket_name">普通僵尸的夹克</text>
+  <text id="PVZJacket_desc">棕色夹克的袖口已经开线，条纹领带却还打得很端正。</text>
+  <text id="PVZPot_name">戴夫的锅</text>
+  <text id="PVZPot_desc">移动速度 +3，生命上限 +15，精神上限 -10。</text>
+</localize>

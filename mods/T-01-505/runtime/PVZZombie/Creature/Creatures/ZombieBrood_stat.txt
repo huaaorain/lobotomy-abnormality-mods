@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<creature>
+  <script>ZombieBrood</script>
+  <stat>
+    <hp>480</hp>
+    <speed>7.2</speed>
+    <defense id="1">
+      <defenseElement type="R">1.5</defenseElement>
+      <defenseElement type="W">0</defenseElement>
+      <defenseElement type="B">1</defenseElement>
+      <defenseElement type="P">0</defenseElement>
+    </defense>
+  </stat>
+  <anim prefab="Custom/ZombieAnim" />
+  <attackType openLevel="1">RED</attackType>
+  <riskLevel openLevel="1">WAW</riskLevel>
+</creature>

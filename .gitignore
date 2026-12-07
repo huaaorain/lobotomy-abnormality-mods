@@ -1,0 +1,20 @@
+# Build products and local packaging
+out/
+bin/
+obj/
+dist/
+release-build/
+*.dll
+*.pdb
+*.zip
+
+# Local tooling and credentials
+__pycache__/
+*.pyc
+.vs/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
