@@ -80,6 +80,10 @@ Restart the game. Once you draw **T-01-505** during a facility expansion and con
 
 <!-- release-catalog:end -->
 
+## 🧰 Mod Development Guide
+
+For the repository workflow, custom abnormality behavior, and collection releases, see the [Abnormality Mod development playbook](docs/mod-development-playbook.md) (Simplified Chinese).
+
 <a id="license"></a>
 
 ## 📄 License

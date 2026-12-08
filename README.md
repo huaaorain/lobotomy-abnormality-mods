@@ -80,6 +80,10 @@
 
 <!-- release-catalog:end -->
 
+## 🧰 Mod 制作手册
+
+复用本仓库结构、实现异想体特殊能力或准备合集发行时，可参考[异想体 Mod 制作手册](docs/mod-development-playbook.md)。
+
 <a id="license"></a>
 
 ## 📄 许可证

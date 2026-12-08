@@ -80,6 +80,10 @@
 
 <!-- release-catalog:end -->
 
+## 🧰 Mod 製作手冊
+
+若要沿用本倉庫結構、實作異想體特殊能力或準備合輯發行，請參考[異想體 Mod 製作手冊](docs/mod-development-playbook.md)。
+
 <a id="license"></a>
 
 ## 📄 授權條款
