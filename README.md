@@ -90,6 +90,7 @@
 
 ## 📈 Star 趋势
 
+<p align="center">
 <a href="https://www.star-history.com/huaaorain/lobotomy-abnormality-mods#history">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=huaaorain/lobotomy-abnormality-mods&amp;type=Date&amp;theme=dark">
@@ -97,3 +98,4 @@
     <img alt="项目在 GitHub 上的 Star 趋势" src="https://api.star-history.com/chart?repos=huaaorain/lobotomy-abnormality-mods&amp;type=Date">
   </picture>
 </a>
+</p>
