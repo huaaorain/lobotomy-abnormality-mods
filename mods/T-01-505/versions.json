@@ -28,6 +28,17 @@
   ],
   "versions": [
     {
+      "version": "1.5.3",
+      "asset": "PVZZombie-1.5.3.zip",
+      "size": 3650171,
+      "sha256": "eaeda684c58e3f0a43ce7b5af94f592f15a957a2366443c17c7af784d5d917c2",
+      "files": 40,
+      "declaredVersion": "1.5.3",
+      "code": "T-01-505",
+      "risk": "WAW",
+      "tag": "v0.1.0"
+    },
+    {
       "version": "1.5.2",
       "asset": "PVZZombie-1.5.2.zip",
       "size": 3648795,

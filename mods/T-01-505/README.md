@@ -4,7 +4,7 @@
 
 「它只是想回到自己的草坪。」这只 WAW 异想体每隔一段时间就换一副僵尸面孔。要让它留在收容室，记得派人做本能工作。
 
-**最新安装包**　[PVZZombie 1.5.2](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.2.zip)
+**最新安装包**　[PVZZombie 1.5.3](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.3.zip)
 
 ## 安装和升级
 
@@ -20,16 +20,17 @@
 
 1.4.5 及以前在图鉴里使用旧名「逃跑的僵尸」，评级 TETH。1.4.6 起改名「我们来了」并升为 WAW。1.4.9 启用 `T-01-505` 和 12 条管理须知。
 
-1.5.0 加入三件 E.G.O。1.5.1 调整锅帽的尺寸和发型显示。1.5.2 修复跨日和重试残留：源头以普通形态、900/900 生命与计数 3 开始工作，雾、子体、上一轮工作和计时都会清理。
+1.5.0 加入三件 E.G.O。1.5.1 调整锅帽的尺寸和发型显示。1.5.2 修复跨日和重试残留：源头以普通形态、900/900 生命与计数 3 开始工作，雾、子体、上一轮工作和计时都会清理。1.5.3 加入由 8 段组成的简体中文背景故事，并在观察等级 IV 完全解锁后将图鉴名称改为「受压迫者」。
 
 ## 本 Mod 的历史安装包
 
-以下 23 份原始 ZIP 随合集 `v0.1.0` 首次集中归档。每行的版本号属于这个 Mod。1.0.0 至 1.3.0 的包内说明未标版本，表中照录原始文件名。文件数不含目录。下载后可在 PowerShell 运行 `Get-FileHash .\PVZZombie-1.5.2.zip -Algorithm SHA256` 核对相应版本。
+以下 24 份原始 ZIP 随合集 `v0.1.0` 首次集中归档。每行的版本号属于这个 Mod。1.0.0 至 1.3.0 的包内说明未标版本，表中照录原始文件名。文件数不含目录。下载后可在 PowerShell 运行 `Get-FileHash .\PVZZombie-1.5.3.zip -Algorithm SHA256` 核对相应版本。
 
 <!-- mod-versions:start -->
 
 | Mod 版本 | 安装包 | 文件数 | SHA-256 |
 |---|---|---:|---|
+| 1.5.3 | [PVZZombie-1.5.3.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.3.zip) | 40 | `eaeda684c58e3f0a43ce7b5af94f592f15a957a2366443c17c7af784d5d917c2` |
 | 1.5.2 | [PVZZombie-1.5.2.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.2.zip) | 40 | `a29a14668109530ef8cb9eef65c71dc00556ed0f0ada42fb287dc1fdeb032147` |
 | 1.5.1 | [PVZZombie-1.5.1.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.1.zip) | 40 | `90c5d2fed5389c5f43c6f926c29cef571451daa7cda0c12706cd4d57be74f09e` |
 | 1.5.0 | [PVZZombie-1.5.0.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.0.zip) | 40 | `5064a7ae6edf81306f1a4b17f2ad00718b423261db70be994e0e85f4fc4a7893` |

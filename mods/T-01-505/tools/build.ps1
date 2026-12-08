@@ -52,7 +52,7 @@ try {
     & $dotnet @argsForCsc
     if ($LASTEXITCODE -ne 0) { throw "C# compilation failed ($LASTEXITCODE)." }
 
-    $zipName = 'PVZZombie-1.5.2.zip'
+    $zipName = 'PVZZombie-1.5.3.zip'
     if ($Package) {
         Compress-Archive -LiteralPath $built -DestinationPath (Join-Path $stage $zipName) -CompressionLevel Optimal
     }

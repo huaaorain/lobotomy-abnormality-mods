@@ -7,7 +7,7 @@
   <img alt="BaseMod 5.0" src="https://img.shields.io/badge/BaseMod-5.0-6A5649">
 </p>
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
-<p align="center"><a href="https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.2.zip"><strong>下載 Mod</strong></a> · <a href="#problems">收容</a> · <a href="#features">能力</a> · <a href="#preview">遊戲畫面</a> · <a href="#quick-start">安裝</a> · <a href="#all-releases">下載與歷史</a> · <a href="https://github.com/huaaorain/lobotomy-abnormality-mods/issues">回報問題</a></p>
+<p align="center"><a href="https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.3.zip"><strong>下載 Mod</strong></a> · <a href="#problems">收容</a> · <a href="#features">能力</a> · <a href="#preview">功能畫面</a> · <a href="#quick-start">安裝</a> · <a href="#all-releases">下載與歷史</a> · <a href="https://github.com/huaaorain/lobotomy-abnormality-mods/issues">回報問題</a></p>
 
 > [!TIP]
 > 第一次遇見 T-01-505 的主管，可以先讀「收容室裡的第一天」。想自己發現霧裡會發生什麼，可以直接跳到安裝。
@@ -33,20 +33,19 @@
 | 走&#8239;廊&#8239;薄&#8239;霧 | 計數歸零後，霧沿通道尋找人員，造成持續精神傷害。在霧中連續停留 10 秒的活人、20 秒的屍體會發生轉化。離開霧後重新計時。第三次轉化後，源頭出逃。 |
 | 進&#8239;攻&#8239;旗 | 揮旗一次，旗手就會朝目標射出一顆大腦。 |
 | 戴&#8239;夫&#8239;的&#8239;鍋 | 從觀察等級 III 起，員工完成工作有機會獲得這件頭飾。佩戴後移動速度 +3、生命上限 +15、精神上限 −10。 |
+| 圖&#8239;鑑&#8239;故&#8239;事 | 簡體中文圖鑑以 8 段故事呈現殭屍與迷霧的背景。觀察等級 IV 完全解鎖後，名稱顯示為「受壓迫者」。 |
 
 <a id="preview"></a>
 
-## 🖼️ 遊戲實機畫面
+## 🖼️ 功能畫面
 
-![T-01-505 中文圖鑑顯示 WAW、收容立繪和三個裝備項目](docs/assets/t-01-505-dossier.png)
+以下遊戲畫面來自 1.5.3 之前的工作版本，展示 E.G.O 外觀和旗幟攻擊。它們不是 1.5.3 的實機截圖；1.5.3 新增了圖鑑故事和完全解鎖後的名稱。
 
-打開圖鑑，中間是「我們來了」的立繪，右側能查看旗子、夾克和鍋。
-
-![員工戴著鍋，身穿破舊的棕色夾克和條紋領帶](docs/assets/t-01-505-ego.png)
+<p align="center"><img src="docs/assets/t-01-505-ego.png" alt="員工佩戴戴夫的鍋並穿著普通殭屍夾克"></p>
 
 中間的員工同時穿著普通殭屍的夾克和戴夫的鍋。
 
-![進攻旗揮出時，走廊裡出現粉紅色的大腦彈體](docs/assets/t-01-505-flag.png)
+<p align="center"><img src="docs/assets/t-01-505-flag.png" alt="進攻旗揮出時，走廊裡出現粉紅色的大腦彈體"></p>
 
 左側員工揮動進攻旗，旗面上繡著一顆大腦。飛到右側目標面前的粉紅色大腦是這次揮旗射出的彈體。
 
@@ -56,7 +55,7 @@
 
 ### 1. 下載「我們來了」
 
-下載 Windows 版 [PVZZombie-1.5.2.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.2.zip)，並在遊戲中裝好 BaseMod 5.0。此安裝包對應異想體版本 1.5.2，合輯標籤為 v0.1.0。
+下載 Windows 版 [PVZZombie-1.5.3.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.3.zip)，並在遊戲中裝好 BaseMod 5.0。此安裝包對應異想體版本 1.5.3，合輯標籤為 v0.1.0。
 
 ### 2. 放入 BaseMods
 
@@ -77,7 +76,7 @@
 
 | Mod | 目前版本 | 安裝包 | 歷史檔案 |
 | --- | --- | --- | --- |
-| T-01-505 · 我們來了 | 1.5.2 | [PVZZombie-1.5.2.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.2.zip) | [所有版本與校驗值](mods/T-01-505/README.zh-TW.md) |
+| T-01-505 · 我們來了 | 1.5.3 | [PVZZombie-1.5.3.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.3.zip) | [所有版本與校驗值](mods/T-01-505/README.zh-TW.md) |
 
 <!-- release-catalog:end -->
 

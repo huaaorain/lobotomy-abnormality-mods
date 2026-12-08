@@ -7,7 +7,7 @@
   <img alt="BaseMod 5.0" src="https://img.shields.io/badge/BaseMod-5.0-6A5649">
 </p>
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
-<p align="center"><a href="https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.2.zip"><strong>Download mod</strong></a> · <a href="#problems">Containment</a> · <a href="#features">Abilities</a> · <a href="#preview">Screenshots</a> · <a href="#quick-start">Install</a> · <a href="#all-releases">Downloads & history</a> · <a href="https://github.com/huaaorain/lobotomy-abnormality-mods/issues">Report an issue</a></p>
+<p align="center"><a href="https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.3.zip"><strong>Download mod</strong></a> · <a href="#problems">Containment</a> · <a href="#features">Abilities</a> · <a href="#preview">Feature images</a> · <a href="#quick-start">Install</a> · <a href="#all-releases">Downloads & history</a> · <a href="https://github.com/huaaorain/lobotomy-abnormality-mods/issues">Report an issue</a></p>
 
 > [!TIP]
 > New managers can start with the first shift below. If you want to discover what happens in the fog yourself, skip straight to installation.
@@ -33,20 +33,19 @@ Wasn't that an ordinary zombie behind the glass yesterday? Check the counter bef
 | Corridor fog | At zero, fog seeks out personnel and deals WHITE damage over time. Continuous contact converts the living after 10 seconds and corpses after 20. Leaving the fog resets exposure. The source breaches after the third conversion. |
 | Rally Flag | Each swing sends a single brain flying toward the target. |
 | Dave’s Pot | From observation level III, an agent can earn the pot by completing work. Wearing it grants +3 movement speed, +15 max HP and −10 max SP. |
+| Dossier story | The Simplified Chinese dossier tells the zombie and fog’s story in eight parts. At observation level IV, its fully unlocked name becomes “受压迫者”. |
 
 <a id="preview"></a>
 
-## 🖼️ In-game screenshots
+## 🖼️ Feature images
 
-![Chinese dossier showing the WAW rating, the zombie portrait and three E.G.O entries](docs/assets/t-01-505-dossier.png)
+These gameplay captures come from earlier working builds before 1.5.3. They show the E.G.O appearance and flag attack, not the 1.5.3 dossier text. Version 1.5.3 adds the dossier story and fully unlocked name.
 
-The dossier shows the zombie in the center. The flag, jacket and pot appear in the equipment panel on the right.
-
-![An agent wears a battered brown jacket, striped tie and cooking pot](docs/assets/t-01-505-ego.png)
+<p align="center"><img src="docs/assets/t-01-505-ego.png" alt="An agent wears Dave’s Pot and the regular zombie jacket"></p>
 
 The agent in the middle is wearing both the Zombie Jacket and Dave’s Pot.
 
-![A pink brain projectile beside the red Rally Flag during a swing](docs/assets/t-01-505-flag.png)
+<p align="center"><img src="docs/assets/t-01-505-flag.png" alt="A pink brain projectile beside the red Rally Flag during a swing"></p>
 
 The agent on the left swings the Rally Flag. One brain is stitched onto the flag. The other, in pink, is the projectile reaching the target on the right.
 
@@ -56,7 +55,7 @@ The agent on the left swings the Rally Flag. One brain is stitched onto the flag
 
 ### 1. Download We are coming
 
-Get the Windows package [PVZZombie-1.5.2.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.2.zip) and install BaseMod 5.0 for the game. The mod is version 1.5.2 in collection v0.1.0.
+Get the Windows package [PVZZombie-1.5.3.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.3.zip) and install BaseMod 5.0 for the game. The mod is version 1.5.3 in collection v0.1.0.
 
 ### 2. Place the folder in BaseMods
 
@@ -77,7 +76,7 @@ Restart the game. Once you draw **T-01-505** during a facility expansion and con
 
 | Mod | Current version | Package | Mod archive |
 | --- | --- | --- | --- |
-| T-01-505 · We are coming | 1.5.2 | [PVZZombie-1.5.2.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.2.zip) | [All versions and checksums](mods/T-01-505/README.en.md) |
+| T-01-505 · We are coming | 1.5.3 | [PVZZombie-1.5.3.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/v0.1.0/PVZZombie-1.5.3.zip) | [All versions and checksums](mods/T-01-505/README.en.md) |
 
 <!-- release-catalog:end -->
 

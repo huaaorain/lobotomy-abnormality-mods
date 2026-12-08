@@ -120,29 +120,129 @@
   },
   "screenshots": [
     {
-      "path": "docs/assets/t-01-505-dossier.png",
-      "description": "In-game WAW dossier, portrait and three E.G.O entries for T-01-505."
-    },
-    {
       "path": "docs/assets/t-01-505-ego.png",
-      "description": "An employee wearing the Zombie Jacket and Dave’s Pot."
+      "description": "Gameplay capture from a pre-1.5.3 build showing the pot and jacket equipment."
     },
     {
       "path": "docs/assets/t-01-505-flag.png",
-      "description": "A Rally Flag swing and the brain projectile in the corridor."
+      "description": "Gameplay capture from a pre-1.5.3 build showing the Rally Flag and its brain projectile."
     }
   ],
   "artifacts": [
     {
-      "path": "release-build/packages/PVZZombie-1.5.2.zip",
-      "download_name": "PVZZombie-1.5.2.zip",
+      "path": "release-build/packages/PVZZombie-1.5.3.zip",
+      "download_name": "PVZZombie-1.5.3.zip",
       "role": "standard",
       "required": true,
-      "description": "Current mod and three E.G.O items.",
+      "description": "Latest T-01-505 mod version with finalized dossier story and unlocked name.",
       "localized_descriptions": {
-        "zh-CN": "当前版本。含 T-01-505 与三件 E.G.O。",
-        "zh-TW": "目前版本。含 T-01-505 與三件 E.G.O。",
-        "en": "Current mod and three E.G.O items."
+        "zh-CN": "T-01-505 最新版本，含定稿图鉴故事及解锁名称。",
+        "zh-TW": "T-01-505 最新版本，含定稿圖鑑故事及解鎖名稱。",
+        "en": "Latest T-01-505 version with finalized dossier story and unlocked name."
+      },
+      "members": {
+        "PVZZombie/PVZZombie.dll": {
+          "zh-CN": "异想体行为程序集",
+          "zh-TW": "異想體行為組件",
+          "en": "Mod behavior assembly."
+        },
+        "PVZZombie/Creature/CreatureGen/ZombieAbnormality.xml": {
+          "zh-CN": "加入异想体抽取池",
+          "zh-TW": "加入異想體抽取池",
+          "en": "Abnormality draw pool."
+        },
+        "PVZZombie/Creature/CreatureList/ZombieAbnormality.*": {
+          "zh-CN": "注册编号与配置入口",
+          "zh-TW": "註冊編號與設定入口",
+          "en": "Abnormality registration."
+        },
+        "PVZZombie/Creature/CreatureInfo/*/ZombieAbnormality.xml": {
+          "zh-CN": "该语言的图鉴与管理须知",
+          "zh-TW": "該語言的圖鑑與管理須知",
+          "en": "Dossier and management tips."
+        },
+        "PVZZombie/Creature/Creatures/ZombieAbnormality_stat.xml": {
+          "zh-CN": "源头的收容与战斗数值",
+          "zh-TW": "源頭的收容與戰鬥數值",
+          "en": "Source stats and work data."
+        },
+        "PVZZombie/Creature/Creatures/ZombieBrood_stat.txt": {
+          "zh-CN": "僵尸后代的战斗数值",
+          "zh-TW": "殭屍後代的戰鬥數值",
+          "en": "Offspring stats."
+        },
+        "PVZZombie/Creature/Portrait/Zombie.png": {
+          "zh-CN": "异想体图鉴立绘",
+          "zh-TW": "異想體圖鑑立繪",
+          "en": "Dossier portrait."
+        },
+        "PVZZombie/CreatureAnimation/ZombieAnim/atlas.txt": {
+          "zh-CN": "动画图集区域",
+          "zh-TW": "動畫圖集區域",
+          "en": "Sprite atlas layout."
+        },
+        "PVZZombie/CreatureAnimation/ZombieAnim/json.txt": {
+          "zh-CN": "骨骼与动作配置",
+          "zh-TW": "骨骼與動作設定",
+          "en": "Skeleton and animations."
+        },
+        "PVZZombie/CreatureAnimation/ZombieAnim/skeleton.png": {
+          "zh-CN": "僵尸动画纹理图集",
+          "zh-TW": "殭屍動畫紋理圖集",
+          "en": "Animation texture atlas."
+        },
+        "PVZZombie/Equipment/txts/ZombieBite.txt": {
+          "zh-CN": "僵尸啃咬攻击数据",
+          "zh-TW": "殭屍啃咬攻擊資料",
+          "en": "Zombie bite attack data."
+        },
+        "PVZZombie/Equipment/txts/PVZEgo.txt": {
+          "zh-CN": "旗、夹克与锅的装备定义",
+          "zh-TW": "旗、夾克與鍋的裝備定義",
+          "en": "E.G.O equipment definitions."
+        },
+        "PVZZombie/Equipment/xmls/*/PVZEgo.xml": {
+          "zh-CN": "该语言的 E.G.O 名称和说明",
+          "zh-TW": "該語言的 E.G.O 名稱和說明",
+          "en": "E.G.O names and descriptions."
+        },
+        "PVZZombie/Equipment/Effects/PVZFlagBrain.png": {
+          "zh-CN": "进攻旗大脑弹体",
+          "zh-TW": "進攻旗大腦彈體",
+          "en": "Flag projectile sprite."
+        },
+        "PVZZombie/Equipment/Sprite/Armor/930122.png": {
+          "zh-CN": "普通僵尸的夹克",
+          "zh-TW": "普通殭屍的夾克",
+          "en": "Zombie Jacket sprite."
+        },
+        "PVZZombie/Equipment/Sprite/Attachment/PVZDavePot.png": {
+          "zh-CN": "戴夫的锅头饰",
+          "zh-TW": "戴夫的鍋頭飾",
+          "en": "Pot gift sprite."
+        },
+        "PVZZombie/Equipment/Sprite/Weapon/PVZFlag.png": {
+          "zh-CN": "进攻旗武器贴图",
+          "zh-TW": "進攻旗武器貼圖",
+          "en": "Rally Flag sprite."
+        },
+        "PVZZombie/Info/cn/Info.xml": {
+          "zh-CN": "中文 Mod 管理器说明",
+          "zh-TW": "中文 Mod 管理器說明",
+          "en": "Mod Manager description."
+        }
+      }
+    },
+    {
+      "path": "release-build/packages/PVZZombie-1.5.2.zip",
+      "download_name": "PVZZombie-1.5.2.zip",
+      "role": "metadata",
+      "required": true,
+      "description": "Original T-01-505 mod version 1.5.2 (WAW).",
+      "localized_descriptions": {
+        "zh-CN": "原始 1.5.2 安装包，T-01-505，WAW。",
+        "zh-TW": "原始 1.5.2 安裝包，T-01-505，WAW。",
+        "en": "Original 1.5.2 mod package (T-01-505, WAW)."
       },
       "members": {
         "PVZZombie/PVZZombie.dll": {
@@ -240,7 +340,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.5.1.zip",
       "download_name": "PVZZombie-1.5.1.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.5.1 mod (T-01-505, WAW).",
       "localized_descriptions": {
@@ -344,7 +444,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.5.0.zip",
       "download_name": "PVZZombie-1.5.0.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.5.0 mod (T-01-505, WAW).",
       "localized_descriptions": {
@@ -448,7 +548,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.9.zip",
       "download_name": "PVZZombie-1.4.9.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.9 mod (T-01-505, WAW).",
       "localized_descriptions": {
@@ -522,7 +622,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.8.zip",
       "download_name": "PVZZombie-1.4.8.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.8 mod (T-00-00-01, WAW).",
       "localized_descriptions": {
@@ -596,7 +696,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.7.zip",
       "download_name": "PVZZombie-1.4.7.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.7 mod (T-00-00-01, WAW).",
       "localized_descriptions": {
@@ -670,7 +770,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.6.zip",
       "download_name": "PVZZombie-1.4.6.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.6 mod (T-00-00-01, WAW).",
       "localized_descriptions": {
@@ -744,7 +844,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.5.zip",
       "download_name": "PVZZombie-1.4.5.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.5 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -818,7 +918,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.4.zip",
       "download_name": "PVZZombie-1.4.4.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.4 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -892,7 +992,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.3.zip",
       "download_name": "PVZZombie-1.4.3.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.3 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -966,7 +1066,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.2.zip",
       "download_name": "PVZZombie-1.4.2.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.2 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1040,7 +1140,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.1.zip",
       "download_name": "PVZZombie-1.4.1.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.1 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1114,7 +1214,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.4.0.zip",
       "download_name": "PVZZombie-1.4.0.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.4.0 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1188,7 +1288,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.3.0.zip",
       "download_name": "PVZZombie-1.3.0.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.3.0 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1262,7 +1362,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.2.1.zip",
       "download_name": "PVZZombie-1.2.1.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.2.1 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1336,7 +1436,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.2.0.zip",
       "download_name": "PVZZombie-1.2.0.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.2.0 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1410,7 +1510,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.1.3.zip",
       "download_name": "PVZZombie-1.1.3.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.1.3 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1479,7 +1579,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.1.2.zip",
       "download_name": "PVZZombie-1.1.2.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.1.2 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1548,7 +1648,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.1.1.zip",
       "download_name": "PVZZombie-1.1.1.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.1.1 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1617,7 +1717,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.1.0.zip",
       "download_name": "PVZZombie-1.1.0.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.1.0 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1686,7 +1786,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.0.2.zip",
       "download_name": "PVZZombie-1.0.2.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.0.2 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1750,7 +1850,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.0.1.zip",
       "download_name": "PVZZombie-1.0.1.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.0.1 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
@@ -1814,7 +1914,7 @@
     {
       "path": "release-build/packages/PVZZombie-1.0.0.zip",
       "download_name": "PVZZombie-1.0.0.zip",
-      "role": "archive",
+      "role": "metadata",
       "required": true,
       "description": "Original 1.0.0 mod (T-00-00-01, TETH).",
       "localized_descriptions": {
