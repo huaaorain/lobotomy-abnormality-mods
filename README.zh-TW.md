@@ -10,3 +10,27 @@
     </tr>
   </tbody>
 </table>
+
+## 功能性 Mod
+
+<table align="center">
+  <thead>
+    <tr><th>Mod 名稱</th><th>Mod 功能簡述</th><th>詳情</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle" rowspan="2"><strong>異想體選擇器</strong><br><a href="https://github.com/huaaorain/AbnormalityPicker/releases/download/v0.1.6/AbnormalityPicker-0.1.6.zip">下載 0.1.6</a></td>
+      <td>在抽取畫面依名稱或編號查找原生與 Mod 異想體，選為本輪的抽取結果。</td>
+      <td align="center" valign="middle" rowspan="2"><a href="https://github.com/huaaorain/AbnormalityPicker/blob/main/README.zh-TW.md">詳情</a></td>
+    </tr>
+    <tr><td>將選中的異想體放進指定的既有收容室，方便測試收容與出逃機制。</td></tr>
+  </tbody>
+</table>
+
+## 異想體 Mod
+
+### T-01-505 · 我們來了
+
+這隻 WAW 級殭屍每 30 秒變換一次形態。本能工作能提高逆卡巴拉計數器。計數歸零時，殭屍仍在收容室裡，走廊裡卻會出現追尋人員的薄霧。霧轉化三名個體後，殭屍才會出逃。
+
+[詳情 · 安裝與版本紀錄](mods/T-01-505/README.zh-TW.md) · [下載 0.1.0](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip)

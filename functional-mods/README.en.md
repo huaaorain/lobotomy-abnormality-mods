@@ -6,9 +6,12 @@
   <thead>
     <tr><th align="center">Mod Name</th><th align="center">Mod Function Summary</th><th align="center">Details</th></tr>
   </thead>
-  <tbody></tbody>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle" rowspan="2"><strong>Abnormality Picker</strong></td>
+      <td>Search vanilla and modded Abnormalities by name or code and choose one for the current extraction.</td>
+      <td align="center" valign="middle" rowspan="2"><a href="https://github.com/huaaorain/AbnormalityPicker/blob/main/README.en.md">Details</a></td>
+    </tr>
+    <tr><td>Place the selected Abnormality in an occupied containment unit to test its work and breach behavior.</td></tr>
+  </tbody>
 </table>
-
-<p align="center">No utility mods are listed yet.</p>
-
-<!-- When a Mod has multiple functions, merge its name cell with rowspan and center it vertically and horizontally. -->

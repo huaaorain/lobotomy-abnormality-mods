@@ -10,3 +10,27 @@
     </tr>
   </tbody>
 </table>
+
+## Utility Mods
+
+<table align="center">
+  <thead>
+    <tr><th>Mod Name</th><th>Mod Function Summary</th><th>Details</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle" rowspan="2"><strong>Abnormality Picker</strong><br><a href="https://github.com/huaaorain/AbnormalityPicker/releases/download/v0.1.6/AbnormalityPicker-0.1.6.zip">Download 0.1.6</a></td>
+      <td>Search vanilla and modded Abnormalities by name or code and choose one for the current extraction.</td>
+      <td align="center" valign="middle" rowspan="2"><a href="https://github.com/huaaorain/AbnormalityPicker/blob/main/README.en.md">Details</a></td>
+    </tr>
+    <tr><td>Place the selected Abnormality in an occupied containment unit to test its work and breach behavior.</td></tr>
+  </tbody>
+</table>
+
+## Abnormality Mods
+
+### T-01-505 · We are coming
+
+This WAW-class zombie changes form every 30 seconds. Instinct work raises its Qliphoth Counter. When the counter reaches zero, the zombie stays in containment while mist moves through the corridors in search of staff. The zombie breaches once the mist has transformed three people or corpses.
+
+[Details · Installation and release history](mods/T-01-505/README.en.md) · [Download 0.1.0](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip)

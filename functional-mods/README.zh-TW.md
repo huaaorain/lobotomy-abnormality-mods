@@ -6,9 +6,12 @@
   <thead>
     <tr><th align="center">Mod 名稱</th><th align="center">Mod 功能簡述</th><th align="center">詳情</th></tr>
   </thead>
-  <tbody></tbody>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle" rowspan="2"><strong>異想體選擇器</strong></td>
+      <td>在抽取畫面依名稱或編號查找原生與 Mod 異想體，選為本輪的抽取結果。</td>
+      <td align="center" valign="middle" rowspan="2"><a href="https://github.com/huaaorain/AbnormalityPicker/blob/main/README.zh-TW.md">詳情</a></td>
+    </tr>
+    <tr><td>將選中的異想體放進指定的既有收容室，方便測試收容與出逃機制。</td></tr>
+  </tbody>
 </table>
-
-<p align="center">目前尚無收錄的功能性 Mod。</p>
-
-<!-- When a Mod has multiple functions, merge its name cell with rowspan and center it vertically and horizontally. -->
