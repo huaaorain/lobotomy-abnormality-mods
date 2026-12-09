@@ -5,6 +5,10 @@ param(
     [string]$BaseAssembly,
     [string]$HarmonyAssembly,
     [string]$CscDll,
+    [ValidatePattern('^(?!\.{1,2}$)[A-Za-z0-9][A-Za-z0-9._-]*$')]
+    [string]$OutputDirectoryName = 'out',
+    [ValidatePattern('^\d+\.\d+\.\d+$')]
+    [string]$Version = '0.1.0',
     [switch]$Package
 )
 
@@ -32,7 +36,7 @@ $compiler = (Resolve-Path -LiteralPath $CscDll).Path
 $sources = @(Get-ChildItem -LiteralPath (Join-Path $root 'src/Shared') -File -Filter '*.cs' | Sort-Object Name)
 $sources += @(Get-ChildItem -LiteralPath (Join-Path $root 'src/PVZZombie') -File -Filter '*.cs' | Sort-Object Name)
 
-$out = Join-Path $root 'out'
+$out = Join-Path $root $OutputDirectoryName
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 if ((Get-Item -LiteralPath $out).Attributes.HasFlag([IO.FileAttributes]::ReparsePoint)) {
     throw 'The output directory must be a regular directory inside the module.'
@@ -52,7 +56,7 @@ try {
     & $dotnet @argsForCsc
     if ($LASTEXITCODE -ne 0) { throw "C# compilation failed ($LASTEXITCODE)." }
 
-    $zipName = 'PVZZombie-1.5.3.zip'
+    $zipName = 'PVZZombie-' + $Version + '.zip'
     if ($Package) {
         Compress-Archive -LiteralPath $built -DestinationPath (Join-Path $stage $zipName) -CompressionLevel Optimal
     }

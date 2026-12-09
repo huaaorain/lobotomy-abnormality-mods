@@ -1,4 +1,4 @@
-"""Verify and stage a mod's original packages, and render its localized download tables."""
+"""Verify one formal release package and render its localized release catalog."""
 import argparse
 import hashlib
 import json
@@ -10,13 +10,16 @@ from xml.etree import ElementTree
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-BEGIN = "<!-- mod-versions:start -->"
-END = "<!-- mod-versions:end -->"
+BEGIN = "<!-- release-catalog:start -->"
+END = "<!-- release-catalog:end -->"
+LEGACY_BEGIN = "<!-- mod-versions:start -->"
+LEGACY_END = "<!-- mod-versions:end -->"
 PAGES = {
-    "README.md": ("Mod 版本", "安装包", "文件数"),
-    "README.zh-TW.md": ("Mod 版本", "安裝包", "檔案數"),
-    "README.en.md": ("Mod version", "Install package", "Files"),
+    "README.md": ("版本", "发布日期", "安装包", "发布说明", "SHA-256"),
+    "README.zh-TW.md": ("版本", "發布日期", "安裝包", "發行說明", "SHA-256"),
+    "README.en.md": ("Version", "Release date", "Package", "Release notes", "SHA-256"),
 }
+DETAILS = {"README.md": "查看", "README.zh-TW.md": "查看", "README.en.md": "Details"}
 
 
 def digest(path):
@@ -77,79 +80,105 @@ def validate_package(path, config):
             "code": dossier.findtext(".//codeNo"), "risk": dossier.findtext(".//riskLevel")}
 
 
-def render(doc, rows, repo, headings):
+def render(doc, rows, repo, headings, filename):
     if doc.count(BEGIN) != 1 or doc.count(END) != 1:
         raise ValueError("Missing or repeated download-table markers")
     first, rest = doc.split(BEGIN)
     _, last = rest.split(END)
-    lines = ["| " + " | ".join((*headings, "SHA-256")) + " |", "|---|---|---:|---|"]
+    lines = ["| " + " | ".join(headings) + " |", "|---|---|---|---|---|"]
     for row in rows:
-        url = f"https://github.com/{repo}/releases/download/{row['tag']}/{row['asset']}"
-        lines.append(f"| {row['version']} | [{row['asset']}]({url}) | {row['files']} | `{row['sha256']}` |")
-    return first + BEGIN + "\n\n" + "\n".join(lines) + "\n\n" + END + last
+        release_url = f"https://github.com/{repo}/releases/tag/{row['tag']}"
+        download_url = f"https://github.com/{repo}/releases/download/{row['tag']}/{row['asset']}"
+        lines.append(
+            f"| {row['version']} | {row['date']} | [{row['asset']}]({download_url}) "
+            f"| [{DETAILS[filename]}]({release_url}) | `{row['sha256']}` |"
+        )
+    rendered = first + BEGIN + "\n\n" + "\n".join(lines) + "\n\n" + END + last
+    if rendered.count(LEGACY_BEGIN) == 1 and rendered.count(LEGACY_END) == 1:
+        start = rendered.index(LEGACY_BEGIN)
+        end = rendered.index(LEGACY_END) + len(LEGACY_END)
+        section = rendered.rfind("\n## ", 0, start)
+        catalog_end = rendered.rfind(END, 0, start)
+        if section > catalog_end:
+            rendered = rendered[:section].rstrip() + "\n\n" + rendered[end:].lstrip()
+        else:
+            rendered = rendered[:start] + rendered[end:]
+    return rendered
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mod", help="Mod folder name inside mods/")
+    parser.add_argument("--version", required=True, help="Formal release version, for example 0.1.0")
     parser.add_argument("--source", type=Path, help="Local directory with original ZIPs, default is release-build/packages")
     parser.add_argument("--stage", action="store_true", help="Copy verified originals to release-build/packages")
-    parser.add_argument("--write", action="store_true", help="Update the catalog and localized download tables")
-    parser.add_argument("--tag", help="Collection release tag for newly added packages")
+    parser.add_argument("--write", action="store_true", help="Record this uploaded release and update localized release tables")
+    parser.add_argument("--tag", help="This mod's release tag for a newly uploaded package")
+    parser.add_argument("--date", help="Publication date in YYYY-MM-DD format for a new release")
     args = parser.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9_-]+", args.mod):
         parser.error("Invalid mod folder name")
+    if not re.fullmatch(r"\d+\.\d+\.\d+", args.version):
+        parser.error("Version must use MAJOR.MINOR.PATCH format")
     if args.tag and not re.fullmatch(r"[A-Za-z0-9._-]+", args.tag):
         parser.error("Invalid release tag")
+    if args.date and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.date):
+        parser.error("Date must use YYYY-MM-DD format")
     folder = ROOT / "mods" / args.mod
     catalog = folder / "versions.json"
     cfg = json.loads(catalog.read_text(encoding="utf-8"))
     dest = ROOT / "release-build" / "packages"
     source = args.source if args.source else dest
     known = {r["version"]: r for r in cfg["versions"]}
-    rows = dict(known)
-    paths = sorted(source.glob(cfg["package"] + "-*.zip"))
-    if not paths:
-        parser.error(f"No {cfg['package']} ZIPs in {source}")
-    for path in paths:
-        row = validate_package(path, cfg)
-        version = row["version"]
-        if version in known:
-            row["tag"] = known[version]["tag"]
-            if row != known[version]:
-                parser.error(f"An existing archive changed: {path.name}")
-        else:
-            if not args.write or not args.tag:
-                parser.error(f"New version {version} needs --write and --tag")
+    path = source / f"{cfg['package']}-{args.version}.zip"
+    if not path.is_file():
+        parser.error(f"Formal release package not found: {path}")
+    row = validate_package(path, cfg)
+    existing = known.get(args.version)
+    if existing:
+        for key in ("asset", "size", "sha256", "files", "declaredVersion", "code", "risk"):
+            if row.get(key) != existing.get(key):
+                parser.error(f"A published archive changed: {path.name}")
+        if args.tag and args.tag != existing["tag"]:
+            parser.error(f"Published tag mismatch for {args.version}")
+        if args.date and args.date != existing["date"]:
+            parser.error(f"Published date mismatch for {args.version}")
+        row = existing
+    else:
+        if args.write:
+            if not args.tag or not args.date:
+                parser.error(f"New release {args.version} needs --tag and --date")
+            expected_tag = cfg["tag_prefix"] + args.version
+            if args.tag != expected_tag:
+                parser.error(f"Expected this mod's tag {expected_tag}")
             row["tag"] = args.tag
-        rows[version] = row
-    if not args.source:
-        missing = set(known) - {p.stem.split("-")[-1] for p in paths}
-        if missing:
-            parser.error(f"Missing staged archives: {sorted(missing)}")
+            row["date"] = args.date
     if args.stage:
         dest.mkdir(parents=True, exist_ok=True)
-        for path in paths:
-            target = dest / path.name
-            expected = rows[path.stem.split("-")[-1]]["sha256"]
+        target = dest / path.name
+        expected = row["sha256"]
+        if target.resolve() != path.resolve():
             if target.exists() and digest(target) != expected:
                 parser.error(f"Existing staged archive differs: {target.name}")
             if not target.exists():
                 shutil.copyfile(path, target)
             if digest(target) != expected:
                 parser.error(f"Staging verification failed: {target.name}")
-    cfg["versions"] = sorted(rows.values(), key=lambda r: tuple(map(int, r["version"].split("."))), reverse=True)
+    rows = dict(known)
+    if args.write:
+        rows[args.version] = row
+        cfg["versions"] = sorted(rows.values(), key=lambda r: tuple(map(int, r["version"].split("."))), reverse=True)
     for filename, headings in PAGES.items():
         page = folder / filename
         before = page.read_text(encoding="utf-8")
-        after = render(before, cfg["versions"], cfg["repository"], headings)
+        after = render(before, cfg["versions"] if args.write else list(known.values()), cfg["repository"], headings, filename)
         if args.write:
             page.write_text(after, encoding="utf-8", newline="\n")
-        elif before != after:
+        elif existing and before != after:
             parser.error(f"{page.name}: download table is stale")
     if args.write:
         catalog.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-    print(f"{args.mod}: verified {len(paths)} original ZIPs; {len(rows)} catalog entries")
+    print(f"{args.mod}: verified {path.name}; {len(cfg['versions'])} formal release(s) in the catalog")
 
 
 if __name__ == "__main__":

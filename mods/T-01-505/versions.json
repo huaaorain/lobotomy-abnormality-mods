@@ -1,6 +1,7 @@
 {
   "package": "PVZZombie",
   "repository": "huaaorain/lobotomy-abnormality-mods",
+  "tag_prefix": "T-01-505-v",
   "registrationId": 930101,
   "creatureSource": "ZombieAbnormality",
   "dossier": "Creature/CreatureInfo/cn/ZombieAbnormality.xml",
@@ -26,7 +27,8 @@
     "CreatureAnimation/ZombieAnim/(atlas\\.txt|json\\.txt|skeleton\\.png)",
     "Equipment/(Effects/PVZFlagBrain\\.png|Sprite/(Armor/930122|Attachment/PVZDavePot|Weapon/PVZFlag)\\.png|txts/(PVZEgo|ZombieBite)\\.txt|xmls/(bg|cn|cn_tr|en|es|fr|jp|kr|pt_br|pt_pt|ru|vn)/PVZEgo\\.xml)"
   ],
-  "versions": [
+  "versions": [],
+  "legacyBuildArchives": [
     {
       "version": "1.5.3",
       "asset": "PVZZombie-1.5.3.zip",

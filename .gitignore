@@ -1,5 +1,6 @@
 # Build products and local packaging
 out/
+out-release-*/
 bin/
 obj/
 dist/
