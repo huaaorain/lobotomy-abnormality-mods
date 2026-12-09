@@ -4,6 +4,10 @@
 
 本仓库的 [PolyForm Noncommercial 1.0.0](LICENSE) 适用于维护者拥有著作权的代码，包括 T-01-505 的 C# 实现和构建脚本。游戏名称、角色设计、原始图像、动画和截图中的第三方内容由各自权利人持有。提取、裁切、重新绘制、拼接或转换为游戏贴图不会改变底层素材的权利归属。
 
+首页中的异想体选择器图鉴和收容室替换截图取自作者独立发布的项目，画面保留了游戏界面及第三方异想体形象。[异想体选择器 v0.1.6 原始截图](https://github.com/huaaorain/AbnormalityPicker/tree/v0.1.6/docs/assets)
+
+The catalog and room-replacement screenshots come from the author's Abnormality Picker project and include the game interface and third-party abnormality art. [Original screenshots from Abnormality Picker v0.1.6](https://github.com/huaaorain/AbnormalityPicker/tree/v0.1.6/docs/assets)
+
 ## T-01-505「我们来了」
 
 | 来源 | 在项目中的使用 |

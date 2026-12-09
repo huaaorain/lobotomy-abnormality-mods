@@ -1,36 +1,68 @@
-<h1 align="center">腦葉公司 Mod 資料庫</h1>
-<p align="center">依用途瀏覽功能性 Mod，依編號瀏覽異想體 Mod。</p>
-<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
+<h1 align="center">📚 腦葉公司 Mod 合集</h1>
+<p align="center">想在下一次抽取時遇見誰？從主管手中的異想體圖鑑，到收容門外的一層薄霧。</p>
+<p align="center"><a href="README.md">简体中文</a> · <strong>繁體中文</strong> · <a href="README.en.md">English</a></p>
 
-<table align="center">
-  <tbody>
-    <tr>
-      <td align="center"><a href="functional-mods/README.zh-TW.md"><strong>🧰<br>功能性 Mod</strong></a></td>
-      <td align="center"><a href="abnormality-mods/README.zh-TW.md"><strong>🧬<br>異想體 Mod</strong></a></td>
-    </tr>
-  </tbody>
-</table>
+<p align="center"><strong>📑 目錄</strong><br><a href="#功能性-mod">🧰 功能性 Mod</a>　·　<a href="#異想體-mod">🧬 異想體 Mod</a></p>
 
-## 功能性 Mod
+<a id="功能性-mod"></a>
 
-<table align="center">
-  <thead>
-    <tr><th>Mod 名稱</th><th>Mod 功能簡述</th><th>詳情</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" valign="middle" rowspan="2"><strong>異想體選擇器</strong><br><a href="https://github.com/huaaorain/AbnormalityPicker/releases/download/v0.1.6/AbnormalityPicker-0.1.6.zip">下載 0.1.6</a></td>
-      <td>在抽取畫面依名稱或編號查找原生與 Mod 異想體，選為本輪的抽取結果。</td>
-      <td align="center" valign="middle" rowspan="2"><a href="https://github.com/huaaorain/AbnormalityPicker/blob/main/README.zh-TW.md">詳情</a></td>
-    </tr>
-    <tr><td>將選中的異想體放進指定的既有收容室，方便測試收容與出逃機制。</td></tr>
-  </tbody>
-</table>
+## 🧰 功能性 Mod
 
-## 異想體 Mod
+### 🗃️ 異想體選擇器
 
-### T-01-505 · 我們來了
+剛裝好一隻異想體，想看看牠住進收容室的樣子，三扇門後卻都找不到牠。等抽取動畫結束，點右上角的「異想體庫」，就能從本輪可用的圖鑑裡親自挑選。
 
-這隻 WAW 級殭屍每 30 秒變換一次形態。本能工作能提高逆卡巴拉計數器。計數歸零時，殭屍仍在收容室裡，走廊裡卻會出現追尋人員的薄霧。霧轉化三名個體後，殭屍才會出逃。
+#### 🔎 從圖鑑裡挑一隻異想體
 
-[詳情 · 安裝與版本紀錄](mods/T-01-505/README.zh-TW.md) · [下載 0.1.0](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip)
+- ✅ **篩選候選** 在原生與 Mod 圖鑑間切換，輸入名稱、編號、風險等級或來源。已安裝且進入有效抽取池的 Mod 異想體也能找到。
+- ✅ **固定檔案** 游標停在卡片上可預覽，點一下可固定左側資料。綠色的「場上已存在」標記會告訴你誰已經住進設施。
+- ✅ **提交本輪抽取** 連點同一張卡片兩下即可選定。想回到原先的三個候選時，點「關閉」。
+
+<p align="center"><img src="docs/assets/picker-catalog.png" width="800" alt="異想體選擇器的原生圖鑑，右側選中「1.76兆赫」，左側顯示其肖像與抽取簡介。"><br><em>金色標記停在哪張卡片上，左側就保留哪份檔案。圖中選中的是「1.76兆赫」。</em></p>
+
+#### 🚪 幫收容室換一位住戶
+
+- ✅ **選房間** 選好卡片，點「替換場上異想體」，依部門與原住戶找到目標收容室。
+- ✅ **確認替換** 核對新舊住戶後確認。替換完成後，仍可繼續本輪抽取。
+
+<p align="center"><img src="docs/assets/picker-replacement.png" width="460" alt="替換確認視窗詢問是否將血舞鞋放入 Malkuth 部門原屬焦化少女的收容室。"><br><em>這裡要把「血舞鞋」放進「焦化少女」的房間。點「重選收容室」還可以換一個位置。</em></p>
+
+[下載異想體選擇器 0.1.6](https://github.com/huaaorain/AbnormalityPicker/releases/download/v0.1.6/AbnormalityPicker-0.1.6.zip) · [安裝指南與歷史版本](https://github.com/huaaorain/AbnormalityPicker/blob/main/README.zh-TW.md) · [功能性 Mod 目錄](functional-mods/README.zh-TW.md)
+
+<a id="異想體-mod"></a>
+
+## 🧬 異想體 Mod
+
+### 🧟 T-01-505 · 我們來了
+
+> 它只是想回到自己的草坪。
+
+#### 📖 收容檔案
+
+城郊有一棟沒有窗的樓。工人們每天把空箱子從一樓搬到三樓，再從三樓搬回一樓。有人問主管，為什麼要一直搬。主管只往門外指了指。那裡排著一隊拿著畢業證書、等一份工作的人。
+
+這隻 **WAW** 級異想體把那支隊伍帶進了設施。第一次巡查時，門裡站著個繫條紋領帶的普通殭屍。半分鐘後再看，牠可能已經戴上鐵桶，或換上了美式足球護具。你認得這些來自《植物大戰殭屍》的裝扮，但收容門從頭到尾都關著。
+
+<p align="center"><img src="docs/assets/t-01-505-forms.png" width="740" alt="T-01-505 的四種遊戲形態，從左到右為普通殭屍、路障殭屍、鐵桶殭屍與美式足球殭屍。"><br><em>同一間收容室裡的四張臉孔。換上新裝時，剩餘生命依原來的百分比換算。</em></p>
+
+#### 🌫️ 計數歸零後，會發生什麼？
+
+- ✅ **形態變化** 多數形態每 30 秒切換，換形後保留目前的生命百分比。
+- ✅ **穩定收容** 完成本能工作使逆卡巴拉計數器 +1，上限為 3。計數歸零後及時完成本能工作，也能讓霧消散。
+- ✅ **迷霧感染** 霧沿通道靠近最近可抵達的職員或文職，並對活人持續造成白色傷害。活人連續接觸 10 秒、屍體連續接觸 20 秒會轉化，離開霧區便重新計時。
+- ✅ **出逃條件** 每轉化一人，霧的半徑加倍。第三人轉化後，迷霧消散，收容門打開。
+
+#### 🚩 E.G.O 武器 · 進攻旗
+
+- ✅ **進攻旗** 旗面上畫著一顆大腦。每次揮旗，都會飛出一顆粉紅色的大腦，命中造成 12–18 點基礎紅色傷害。
+
+<p align="center"><img src="docs/assets/t-01-505-flag.png" width="680" alt="員工在走廊揮動紅旗，一顆粉紅色的大腦飛向前方目標。"></p>
+
+#### 🛡️ E.G.O 護甲與飾品
+
+- ✅ **普通殭屍的夾克** 袖口已經開線，條紋領帶卻還打得很端正。穿上後承受的紅色傷害降至 0.5 倍，蒼白傷害增至 1.8 倍。
+- ✅ **戴夫的鍋** 一口倒扣在頭頂的鍋。移動速度 +3、生命上限 +15，精神上限 −10。
+
+<p align="center"><img src="docs/assets/t-01-505-ego.png" width="460" alt="實機畫面中央的員工穿著棕色夾克、繫著條紋領帶，頭戴一口倒扣的鍋。"><br><em>鍋沿壓住了頭髮，領帶還露在夾克外面。兩件 E.G.O 可以一起穿戴。</em></p>
+
+[下載「我們來了」0.1.0](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip) · [異想體檔案、安裝與歷史版本](mods/T-01-505/README.zh-TW.md) · [異想體 Mod 目錄](abnormality-mods/README.zh-TW.md)
