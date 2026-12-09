@@ -78,7 +78,7 @@
 
 | 版本 | 发布日期 | 安装包 | 发布说明 | SHA-256 |
 |---|---|---|---|---|
-| 暂无正式发行版本 | — | — | — | — |
+| 0.1.0 | 2026-12-09 | [PVZZombie-0.1.0.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip) | [查看](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/tag/T-01-505-v0.1.0) | `1b4c346ddba82d74d1dc5a88be9f45fb77fc05122dea870c8a8f2cab2e541ce9` |
 
 <!-- release-catalog:end -->
 

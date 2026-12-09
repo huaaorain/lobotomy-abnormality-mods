@@ -120,9 +120,9 @@ $gameManaged = $env:LOBOTOMY_MANAGED
 
 1. 更新该 Mod 的源码、资源、发行规范、三语详情和发布说明。核对目标仓库、独立标签与包名。
 2. 使用目标游戏与 BaseMod 程序集构建，在干净的暂存目录检查 ZIP 的根目录、内容、CRC 和 SHA-256。记录实际执行的游戏内测试。
-3. 运行发布工具的 `auth` 检查 API 身份、`security-check` 检查源码和安装包、`readme-check` 检查三语页面。Git 推送使用 Git 自己的登录。发布工具从运行进程的 `GITHUB_TOKEN` 或 `GH_TOKEN` 读取目标仓库的 Contents 写入授权。
+3. 运行发布工具的 `security-check` 检查源码和安装包，运行 `readme-check` 检查三语页面。本次 T-01-505 使用已登录的 GitHub CLI 执行远端操作。先用 `gh api user --jq .login` 核对账号，再用 `gh repo view OWNER/REPO --json nameWithOwner,viewerPermission` 核对目标和写权限。同一 Windows 用户可以复用这次登录。直接使用 Python 发布工具写入 GitHub 时，它从当前进程的 `GITHUB_TOKEN` 或 `GH_TOKEN` 读取授权。
 4. 推送已核对的发行源码提交。从该提交生成清单、三语 Release 正文并运行 `preflight`，再推送指向它的注释标签。中断续传时核对远端标签指向的提交和已有草稿。
-5. 创建该 Mod 的 Draft Release，上传版本 ZIP、`release-manifest.json`、`FILE_MANIFEST.md` 和 `SHA256SUMS.txt`。逐项核对草稿的标签、正文、附件数量、大小和哈希后发布。
+5. 用 `gh release list --repo OWNER/REPO` 检查已有草稿。首次发布使用 `gh release create`，传入该 Mod 的标签、`--draft --verify-tag`、`--notes-file` 正文和四个附件路径。附件为版本 ZIP、`release-manifest.json`、`FILE_MANIFEST.md` 和 `SHA256SUMS.txt`。已有草稿中缺少的文件可用 `gh release upload` 补传。用 `gh release view` 逐项比对草稿正文、标签、附件名称、大小和 SHA-256，再用 `gh release edit TAG --repo OWNER/REPO --draft=false` 发布。
 6. 匿名打开独立 Release，下载并校验 ZIP，读取 GitHub 返回的实际发布日期。在仓库根目录执行下例，将日期与目录替换为本次发行值。
 
 ```powershell

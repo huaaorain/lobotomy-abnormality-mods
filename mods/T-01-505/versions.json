@@ -27,5 +27,18 @@
     "CreatureAnimation/ZombieAnim/(atlas\\.txt|json\\.txt|skeleton\\.png)",
     "Equipment/(Effects/PVZFlagBrain\\.png|Sprite/(Armor/930122|Attachment/PVZDavePot|Weapon/PVZFlag)\\.png|txts/(PVZEgo|ZombieBite)\\.txt|xmls/(bg|cn|cn_tr|en|es|fr|jp|kr|pt_br|pt_pt|ru|vn)/PVZEgo\\.xml)"
   ],
-  "versions": []
+  "versions": [
+    {
+      "version": "0.1.0",
+      "asset": "PVZZombie-0.1.0.zip",
+      "size": 3650222,
+      "sha256": "1b4c346ddba82d74d1dc5a88be9f45fb77fc05122dea870c8a8f2cab2e541ce9",
+      "files": 40,
+      "declaredVersion": null,
+      "code": "T-01-505",
+      "risk": "WAW",
+      "tag": "T-01-505-v0.1.0",
+      "date": "2026-12-09"
+    }
+  ]
 }
